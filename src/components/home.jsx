@@ -163,7 +163,7 @@ As part of this course, participants who demonstrate exceptional critical thinki
         >
           <div className="text-center max-w-2xl mx-auto space-y-4">
             <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
-              Why Get <span className="bg-gradient-to-r from-[#c084fc] to-[#818cf8] bg-clip-text text-transparent">Research Certificate</span> From Us
+              Why Get <span className="bg-gradient-to-r from-[#c084fc] to-[#818cf8] bg-clip-text text-transparent"> Certificate</span> From IISPPR
             </h2>
             <p className="text-[#9ca3af] text-base">Designed for policy professionals—learn without needing a CS background.
 
