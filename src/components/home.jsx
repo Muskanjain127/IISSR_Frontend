@@ -65,7 +65,7 @@ export default function HomePage() {
         {/* 1. COMPONENT: ABOUT THE ULTIMATE COURSE (Slides in from LEFT) */}
         <section 
           id="course" 
-          className="scroll-animate opacity-0 -translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] space-y-14"
+          className="scroll-animate opacity-0 -translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] space-y-14 scroll-mt-30"
         >
           {/* Header Concept */}
           <div className="max-w-4xl space-y-6">
@@ -159,7 +159,7 @@ As part of this course, participants who demonstrate exceptional critical thinki
         {/* 2. COMPONENT: WHY GET RESEARCH CERTIFICATE FROM US (Slides in from RIGHT) */}
         <section 
           id="certificate" 
-          className="scroll-animate opacity-0 translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] space-y-14"
+          className="scroll-animate opacity-0 translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] space-y-14 scroll-mt-30"
         >
           <div className="text-center max-w-2xl mx-auto space-y-4">
             <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
@@ -223,7 +223,7 @@ As part of this course, participants who demonstrate exceptional critical thinki
         {/* 3. COMPONENT: WHY SHOULD ENROLL (Slides in from LEFT) */}
         <section 
           id="enroll" 
-          className="scroll-animate opacity-0 -translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] relative rounded-3xl overflow-hidden border border-[#581c87]/30 p-8 md:p-14 bg-gradient-to-br from-[#0c0a12] to-[#040407] shadow-[0_20px_50px_rgba(0,0,0,0.8)] group"
+          className="scroll-animate opacity-0 -translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] relative rounded-3xl scroll-mt-30 overflow-hidden border border-[#581c87]/30 p-8 md:p-14 bg-gradient-to-br from-[#0c0a12] to-[#040407] shadow-[0_20px_50px_rgba(0,0,0,0.8)] group"
         >
           <div className="absolute top-0 right-0 w-96 h-96 bg-[#6b21a8]/10 rounded-full blur-3xl pointer-events-none group-hover:scale-110 transition-transform duration-1000" />
           
@@ -288,7 +288,7 @@ As part of this course, participants who demonstrate exceptional critical thinki
         {/* 4. COMPONENT: ABOUT US (Slides in from RIGHT) */}
         <section 
           id="about" 
-          className="scroll-animate opacity-0 translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] grid md:grid-cols-2 gap-16 items-center border-t border-[#1f1a2e] pt-20"
+          className="scroll-animate opacity-0 translate-x-32 scale-95 transition-all duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] grid md:grid-cols-2 gap-16 items-center scroll-mt-30 border-t border-[#1f1a2e] pt-20"
         >
           {/* Interactive Quote Dashboard */}
           <div className="relative group/quote">
