@@ -44,11 +44,11 @@ export default function HomePage() {
       
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[700px] bg-gradient-to-b from-[#4c1d95]/20 via-[#1e1b4b]/10 to-transparent blur-[150px] pointer-events-none animate-[pulse_6s_infinite_ease-in-out]" />
 
-{/* IISSR Logo (Top Left Corner) */}
+{/* IISPPR Logo (Top Left Corner) */}
 <div className=" z-[60]">
   <div className=" top-8 left-30 text-7xl font-black  uppercase select-none mx-10 my-6 ">
     <span className="bg-gradient-to-r from-[#c084fc] via-[#a855f7] to-[#6366f1] bg-clip-text text-transparent drop-shadow-[0_0_10px_rgba(168,85,247,0.5)]">
-      IISSR
+      IISPPR
     </span>
   </div>
 </div>      <div className="fixed top-6 left-0 right-0 z-50 max-w-xl mx-auto px-4">
@@ -71,7 +71,7 @@ export default function HomePage() {
           <div className="max-w-4xl space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3b0764]/30 border border-[#581c87]/40 text-[#c084fc] text-xs font-semibold tracking-wider uppercase backdrop-blur-sm">
               <span className="w-1.5 h-1.5 rounded-full bg-[#a855f7] animate-ping"></span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#a855f7] absolute"></span> IISSR Academy
+              <span className="w-1.5 h-1.5 rounded-full bg-[#a855f7] absolute"></span> IISPPR Academy
             </div>
             <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
               About The <span className="bg-gradient-to-r from-[#c084fc] via-[#a855f7] to-[#6366f1] bg-clip-text text-transparent animate-pulse">Ultimate Course</span>
@@ -304,7 +304,7 @@ As part of this course, participants who demonstrate exceptional critical thinki
 In a world flooded with technical jargons and one-size-fits-all theories, most courses stay trapped in outdated models, ignoring the real need of computational techniques, data modeling, and research methods.
 
                   </p>
-                  <div className="mt-4 text-xs tracking-widest text-[#6b7280] uppercase font-bold">— IISSPR Vsisitory Philosopy</div>
+                  <div className="mt-4 text-xs tracking-widest text-[#6b7280] uppercase font-bold">— IISPPR Vsisitory Philosopy</div>
                 </div>
               </div>
             </div>
@@ -313,7 +313,7 @@ In a world flooded with technical jargons and one-size-fits-all theories, most c
           {/* Dynamic Descriptive Content */}
           <div className="space-y-6">
             <div className="inline-block px-3 py-1 rounded-md bg-[#1e1b4b]/60 border border-[#4338ca]/50 text-[#818cf8] text-xs font-mono tracking-wider uppercase">
-              IISSPR ACademy
+              IISPPR ACademy
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-none">
               About <span className="bg-gradient-to-r from-[#c084fc] to-[#6366f1] bg-clip-text text-transparent animate-pulse">Us</span>
@@ -334,7 +334,7 @@ In a world flooded with technical jargons and one-size-fits-all theories, most c
 
       {/* Footer Accent */}
       <footer className="border-t border-[#12101a] py-10 text-center text-xs text-[#4b5563] tracking-widest uppercase relative z-10">
-        © 2026 IISSR Academy. Crafted for Excellence.
+        © 2026 IISPPR Academy. Crafted for Excellence.
       </footer>
     </div>
   );
